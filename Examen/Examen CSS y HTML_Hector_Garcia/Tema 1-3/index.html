@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Pagina para WebFest del año 2026"/>
+    <title>WebFest 2026</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <p id="titulo">Logotipo WebFest 2026</p>
+      <nav>
+        <ul>
+          <li>Inicio</li>
+          <li>Talleres</li>
+          <li>Preinscripcion</li>
+        </ul>
+      </nav>
+    </header>
+    <section id="hero">
+      <section class="hero-split">
+        <h1>Construye el Futuro de las Interfaces Web</h1>
+        <p id="badge">⚡ ¡Edición 2026 - Plazas Limitadas!</p>
+        <p>
+          Aprende maquetación moderna, accesibilidad y animaciones en dos días
+          de talleres intensivos en Logroño
+        </p>
+        <button class="btn">Reservar Plaza</button>
+        <button class="btnFondo">Ver Potencias</button>
+      </section>
+      <aside id="videoHero">
+        <video controls width="250">
+          <source
+            src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+            type="video/mp4"
+            alt="Video Interactivo"
+            poster="https://picsum.photos/700/380"
+          />
+        </video>
+      </aside>
+    </section>
+    <main>
+      <section id="talleres">
+        <h2>Talleres</h2>
+        <section id="talleresGrid">
+          <article id="cssGrid" class="tarjeta">
+            <h3>CSS Grid y Subgrid en Producción</h3>
+            <p>
+              Por: Lucía Méndez. Resumen: Domina la creación de cuadrículas
+              complejas y alineación bidimensional sin hacks
+            </p>
+            <button class="btn">Apuntar</button>
+          </article>
+          <article id="animaciones" class="tarjeta">
+            <h3>Microinteracciones con CSS y Rendimiento</h3>
+            <p>
+              Por: Carlos Vidor. Resumen: Aprende a coordinar transiciones y
+              transformaciones aceleradas por hardware a 60 fps.
+            </p>
+            <button class="btn">Apuntar</button>
+          </article>
+          <article id="accesibilidad" class="tarjeta">
+            <h3>Accesibilidad Web y Estándares WCAG</h3>
+            <p>
+              Por: Elena Prado. Resumen: Crea interfaces usables para todos los
+              usuarios y lectores de pantalla desde la semántica HTML5.
+            </p>
+            <button class="btn">Apuntar</button>
+          </article>
+        </section>
+      </section>
+    </main>
+    <aside id="registro">
+      <h2>Registro</h2>
+      <form method="post" action="">
+        <label for="idNombre">Nombre:</label>
+        <input type="text" id="idNombre" class="inputRegistro" required />
+        <label for="idEmail">Email:</label>
+        <input type="email" id="idEmail" class="inputRegistro" required />
+        <label for="idFecha">Fecha:</label>
+        <input type="date" id="idFecha" class="inputRegistro" />
+        <label for="idNivel">Nivel CSS:</label>
+        <input type="range" id="idNivel" class="inputRegistro" />
+        <input type="submit" id="enviar" class="btnFondo" value="Enviar" />
+      </form>
+    </aside>
+    <footer>
+      <p>
+        © 2026 WebFest • Departamento de Informática (IES Comercio, Logroño)
+      </p>
+    </footer>
+  </body>
+</html>

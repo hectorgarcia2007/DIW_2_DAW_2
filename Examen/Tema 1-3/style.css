@@ -1,0 +1,171 @@
+:root {
+  --colorPrincipal: #0084ff;
+  --colorFondo: #fff;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+header {
+  display: flex;
+  position: sticky;
+  width: 100vw;
+  padding: 3%;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  align-items: center;
+  border: var(--colorPrincipal) 1px solid;
+  border-radius: 1rem;
+}
+
+nav ul {
+  display: flex;
+  gap: 2vw;
+}
+
+nav ul li {
+  list-style: none;
+  padding: 1vw;
+}
+
+nav ul li:hover {
+  background-color: var(--colorPrincipal);
+  color: var(--colorFondo);
+}
+
+section h2 {
+  text-decoration: underline;
+}
+
+label {
+  display: flex;
+}
+
+footer {
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  padding: 2vw;
+}
+
+#titulo {
+  padding: 2vw;
+}
+
+#hero {
+  width: 100vw;
+  display: flex;
+}
+
+#badge {
+animation: animacionBadge 10s linear infinite alternate-reverse;
+}
+
+#videoHero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40vw;
+  padding: 4vw;
+  border: var(--colorPrincipal) 1px solid;
+  border-radius: 1rem;
+  overflow: hidden;
+}
+
+#talleres {
+  width: 69vw;
+  height: 40vh;
+  float: left;
+  padding: 3vw;
+  text-align: center;
+  border: var(--colorPrincipal) 1px solid;
+  border-radius: 1rem;
+}
+
+#talleresGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(10vw, 1fr));
+  gap: 5vw;
+}
+
+#registro {
+  width: 30vw;
+  height: 40vh;
+  float: right;
+  padding: 2vw;
+  border: var(--colorPrincipal) 1px solid;
+  border-radius: 1rem;
+  display: grid;
+  justify-content: center;
+  align-items: center;
+}
+
+.btn {
+  padding: 0.5em;
+  background-color: var(--colorFondo);
+  border-color: var(--colorPrincipal);
+  border-radius: 0.5rem;
+}
+
+.btnFondo {
+  padding: 0.5em;
+  background-color: var(--colorPrincipal);
+  border-color: var(--colorPrincipal);
+  color: var(--colorFondo);
+  border-radius: 0.5rem;
+}
+
+.btn:hover {
+  animation: animacionBtn 1s ease-in both;
+}
+
+.btnFondo:hover {
+  animation: animacionBtnFondo 1s ease-in both;
+}
+
+.hero-split {
+  width: 60vw;
+  padding: 4vw;
+  border: var(--colorPrincipal) 1px solid;
+  border-radius: 1rem;
+  align-items: center;
+  justify-content: center;
+}
+
+.inputRegistro:focus {
+  background-color: var(--colorPrincipal);
+  color: var(--colorFondo);
+}
+
+.tarjeta {
+  padding: 2vw;
+  border: var(--colorPrincipal) 1px solid;
+  border-radius: 1rem;
+  display: grid;
+}
+
+@keyframes animacionBadge {
+  to {
+    transform: translateX(50%);
+  }
+}
+
+@keyframes animacionBtn {
+  to {
+    background-color: var(--colorPrincipal);
+    border-color: var(--colorPrincipal);
+    color: var(--colorFondo);
+  }
+}
+
+@keyframes animacionBtnFondo {
+  to {
+    background-color: var(--colorFondo);
+    border-color: var(--colorPrincipal);
+    color: var(--colorPrincipal);
+  }
+}
