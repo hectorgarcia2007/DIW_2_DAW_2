@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link href="custom.css" rel="stylesheet" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.9/js/bootstrap.min.js"></script>
+  </head>
+  <body>
+    <form class="container mb-4 p-4 row">
+      <div class="mb-3 col-12 col-md-6">
+        <label for="pais" class="form-label">Pais</label>
+        <select
+          id="pais"
+          class="form-select"
+          aria-label="Default select example"
+        >
+          <option selected>Elige un pais</option>
+          <option value="es">España</option>
+          <option value="in">Inglaterra</option>
+          <option value="it">Italia</option>
+          <option value="us">Estados Unidos</option>
+        </select>
+      </div>
+      <div class="mb-3 col-12 col-md-6">
+        <label class="form-label">Tipo de usuario:</label>
+        <div class="form-check">
+          <input
+            class="form-check-input"
+            type="radio"
+            name="tipoUsuario"
+            id="Publico"
+          />
+          <label class="form-check-label" for="Publico"> Publico </label>
+        </div>
+        <div class="form-check">
+          <input
+            class="form-check-input"
+            type="radio"
+            name="tipoUsuario"
+            id="Privado"
+            checked
+          />
+          <label class="form-check-label" for="Privado"> Privado </label>
+        </div>
+      </div>
+      <div class="mb-3 col-12 col-md-6">
+        <div class="form-check">
+          <input
+            class="form-check-input"
+            type="checkbox"
+            value=""
+            id="flexCheckDefault"
+          />
+          <label class="form-check-label" for="flexCheckDefault">
+            Aceptar condiciones
+          </label>
+        </div>
+      </div>
+      <div class="col-12 col-md-6">
+        <input
+          type="submit"
+          class="form-control btn btn-primary"
+          value="Enviar"
+        />
+      </div>
+    </form>
+  </body>
+</html>
