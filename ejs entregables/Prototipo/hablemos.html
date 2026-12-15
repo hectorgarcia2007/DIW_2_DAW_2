@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="custom.css" />
+  </head>
+  <body>
+    <section class="p-5 justify-content-center bg-dark text-light">
+      <div class="mb-5 row">
+        <div class="container col-6">
+          <span class="text-danger">06 / Contacto</span>
+          <h2 class="fs-1">HABLEMOS</h2>
+        </div>
+        <div class="container col-6 align-content-end">
+          <p class="fs-6 text-end text-muted">
+            Entradas, accesibilidad, prensa o colaboraciones. Elige un asunto y
+            nuestro equipo te responderá.
+          </p>
+        </div>
+      </div>
+      <div class="mb-5 row g-3 container-fluid">
+        <div class="col-12 col-md-4">
+          <div class="row border border-secondary-subtle p-3">
+            <div class="col-1">
+              <p>01</p>
+            </div>
+            <div class="col-9">
+              <h4>ENTRADAS</h4>
+              <span class="text-muted">tickets@777k.es</span>
+              <span class="text-muted">Respuesta en menos de 24 h</span>
+            </div>
+            <div class="col-1">
+              <span>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  fill="currentColor"
+                  class="bi bi-arrow-up-right"
+                  viewBox="0 0 16 16"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    d="M14 2.5a.5.5 0 0 0-.5-.5h-6a.5.5 0 0 0 0 1h4.793L2.146 13.146a.5.5 0 0 0 .708.708L13 3.707V8.5a.5.5 0 0 0 1 0z"
+                  />
+                </svg>
+              </span>
+            </div>
+          </div>
+          <div class="row border border-secondary-subtle p-3">
+            <div class="col-1">
+              <p>02</p>
+            </div>
+            <div class="col-9">
+              <h4>PRENSA</h4>
+              <span class="text-muted">press@777k.es</span>
+              <span class="text-muted">Acreditaciones y media</span>
+            </div>
+            <div class="col-1">
+              <span>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  fill="currentColor"
+                  class="bi bi-arrow-up-right"
+                  viewBox="0 0 16 16"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    d="M14 2.5a.5.5 0 0 0-.5-.5h-6a.5.5 0 0 0 0 1h4.793L2.146 13.146a.5.5 0 0 0 .708.708L13 3.707V8.5a.5.5 0 0 0 1 0z"
+                  />
+                </svg>
+              </span>
+            </div>
+          </div>
+          <div class="row border border-secondary-subtle p-3">
+            <div class="col-1">
+              <p>03</p>
+            </div>
+            <div class="col-9">
+              <h4>COLABORACIONES</h4>
+              <span class="text-muted">partners@777k.es</span>
+              <span class="text-muted">Marcas y artistas</span>
+            </div>
+            <div class="col-1">
+              <span>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  fill="currentColor"
+                  class="bi bi-arrow-up-right"
+                  viewBox="0 0 16 16"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    d="M14 2.5a.5.5 0 0 0-.5-.5h-6a.5.5 0 0 0 0 1h4.793L2.146 13.146a.5.5 0 0 0 .708.708L13 3.707V8.5a.5.5 0 0 0 1 0z"
+                  />
+                </svg>
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-8 bg-dark border border-secondary-subtle p-3">
+          <form action="">
+            <div class="row mb-3">
+              <div class="col-6">
+                <div class="form-group">
+                  <label for="nombre">NOMBRE</label>
+                  <input
+                    type="text"
+                    class="form-control bg-dark text-light"
+                    id="nombre"
+                    placeholder="Tu nombre"
+                  />
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="form-group">
+                  <label for="email">EMAIL</label>
+                  <input
+                    type="email"
+                    class="form-control bg-dark text-light"
+                    id="email"
+                  />
+                </div>
+              </div>
+            </div>
+            <div class="mb-3">
+              <div class="form-group">
+                <label for="ayuda">ASUNTO</label>
+                <select
+                  class="form-select bg-dark text-light"
+                  aria-label="Default select example"
+                  id="ayuda"
+                >
+                  <option selected>¿En qué podemos ayudarte?</option>
+                  <option>Entradas</option>
+                  <option>Accesibilidad</option>
+                  <option>Prensa</option>
+                  <option>Colaboraciones</option>
+                  <option>Otro</option>
+                </select>
+              </div>
+            </div>
+            <div class="mb-3">
+              <div class="form-group">
+                <label for="mensaje" class="col-12">MENSAJE</label>
+                <textarea
+                  id="mensaje"
+                  class="bg-dark text-light col-12"
+                ></textarea>
+              </div>
+            </div>
+            <div class="mb-3">
+              <div class="form-group">
+                <input type="submit" class="bg-success col-12" />
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
